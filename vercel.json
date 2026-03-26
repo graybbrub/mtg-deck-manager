@@ -1,0 +1,12 @@
+{
+  "rewrites": [
+    {
+      "source": "/api/moxfield/:path*",
+      "destination": "/api/moxfield?path=/:path*"
+    },
+    {
+      "source": "/((?!api/).*)",
+      "destination": "/index.html"
+    }
+  ]
+}

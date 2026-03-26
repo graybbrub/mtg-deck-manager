@@ -1,0 +1,36 @@
+@import "tailwindcss";
+
+@theme {
+  --color-mtg-dark: #1a1a2e;
+  --color-mtg-darker: #0f0f1a;
+  --color-mtg-accent: #6c5ce7;
+  --color-mtg-accent-light: #a29bfe;
+  --color-mtg-gold: #f9ca24;
+  --color-mtg-green: #00b894;
+  --color-mtg-red: #e17055;
+  --color-mtg-blue: #74b9ff;
+  --color-mtg-surface: #2d2d44;
+  --color-mtg-surface-light: #3d3d5c;
+  --color-mtg-text: #dfe6e9;
+  --color-mtg-text-dim: #9a9ab0;
+  --color-tier-s: #ff6b6b;
+  --color-tier-a: #ffa502;
+  --color-tier-b: #70a1ff;
+  --color-tier-c: #7bed9f;
+  --color-tier-d: #a4b0be;
+}
+
+body {
+  @apply bg-mtg-darker text-mtg-text;
+  font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  @apply bg-mtg-darker;
+}
+::-webkit-scrollbar-thumb {
+  @apply bg-mtg-surface-light rounded-full;
+}
